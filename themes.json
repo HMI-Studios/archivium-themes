@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Space",
+    "glass": true,
+    "backgroundImage": "/assets/space.jpg",
+    "backgroundCredit": ["Vecteezy", "https://www.vecteezy.com/free-photos/earth"]
+  }
+]
