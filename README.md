@@ -7,7 +7,10 @@ A repository to store preset themes for [Archivium](https://github.com/HMI-Studi
   "glass": boolean,
   "background": "<CSS string describing the background (such as a color or gradient)>",
   "backgroundImage": "<URL to a background image>",
-  "backgroundCredit": ["<name to credit the background image to>", "<optional URL the credits will link to>"],
+  "backgroundCredit": [
+    "<name to credit the background image to>",
+    "<optional URL the credits will link to>"
+  ]
 }
 ```
 
